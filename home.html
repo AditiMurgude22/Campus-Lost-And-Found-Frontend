@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost & Found</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+<header class="hero">
+
+    <div class="container">
+
+        <div class="hero-top">
+
+            <div>
+
+                <h1>Lost & Found</h1>
+
+                <p>Find or report items</p>
+
+            </div>
+
+            <button class="profile-btn">
+
+                <span class="material-icons-outlined">
+                    person
+                </span>
+
+            </button>
+
+        </div>
+
+        <div class="search-box">
+
+            <span class="material-icons-outlined">
+                search
+            </span>
+
+            <input
+                type="text"
+                placeholder="Search for lost items..."
+            >
+
+        </div>
+
+    </div>
+
+</header>
+
+<main>
+
+<section class="report-section">
+
+    <div class="container">
+
+        <div class="report-card" onclick="window.location.href='report.html'">
+
+            <div class="report-left">
+
+                <div class="plus-circle">
+
+                    <span class="material-icons-outlined">
+                        add
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <h2>Report Item</h2>
+
+                    <p>Lost or found something?</p>
+
+                </div>
+
+            </div>
+
+            <div class="white-dot"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon lost">
+
+                    <span class="material-icons-outlined">
+                        warning
+                    </span>
+
+                </div>
+
+                <h3>Lost Items</h3>
+
+                <p>Browse reports</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <div class="stat-icon found">
+
+                    <span class="material-icons-outlined">
+                        inventory_2
+                    </span>
+
+                </div>
+
+                <h3>Found Items</h3>
+
+                <p>View found</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="categories">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <h2>Categories</h2>
+
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-item">
+                <div class="category-circle">
+                    📱
+                </div>
+                <span>Electronics</span>
+            </div>
+
+            <div class="category-item">
+                <div class="category-circle">
+                    📚
+                </div>
+                <span>Books</span>
+            </div>
+
+            <div class="category-item">
+                <div class="category-circle">
+                    🔑
+                </div>
+                <span>Keys</span>
+            </div>
+
+            <div class="category-item">
+                <div class="category-circle">
+                    🎒
+                </div>
+                <span>Bags</span>
+            </div>
+
+            <div class="category-item">
+                <div class="category-circle">
+                    <span class="material-icons-outlined">category</span>
+                </div>
+                <span>Other</span>
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="recent">
+
+    <div class="container">
+
+        <div class="section-head">
+
+            <h2>Recent Reports</h2>
+
+            <a href="home.html" class="active">View All</a>
+
+        </div>
+
+        <div id="recentReports">
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+<nav class="bottom-nav">
+
+    <a href="home.html" class="active">
+
+        <span class="material-icons-outlined">
+
+            home
+
+        </span>
+
+        <p>Home</p>
+
+    </a>
+
+
+    <a href="messages.html">
+
+        <span class="material-icons-outlined">
+
+            chat
+
+        </span>
+
+        <p>Messages</p>
+
+    </a>
+
+    <a href="report.html">
+
+        <span class="material-icons-outlined">
+
+            report
+
+        </span>
+
+        <p>Report</p>
+
+    </a>
+
+    <a href="profile.html">
+
+        <span class="material-icons-outlined">
+
+            person
+
+        </span>
+
+
+        <p>Profile</p>
+
+    </a>
+
+
+</nav>
+
+<script src="js/api.js"></script>
+
+<script src="js/home.js"></script>
+
+</body>
+
+</html>
+

@@ -1,0 +1,722 @@
+/* ```css */
+/* ===================================
+   REPORT PAGE
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:#F5FAFA;
+    color:#1F2937;
+
+}
+
+/* ===================================
+   CONTAINER
+=================================== */
+
+.container{
+
+    width:92%;
+    max-width:500px;
+    margin:auto;
+
+}
+
+/* ===================================
+   HEADER
+=================================== */
+
+.report-header{
+
+    background:linear-gradient(135deg,#4F9EA4,#2E7C82);
+    color:white;
+
+    padding:24px 0 36px;
+
+    border-bottom-left-radius:30px;
+    border-bottom-right-radius:30px;
+
+    box-shadow:0 6px 18px rgba(0,0,0,.12);
+
+}
+
+.header-top{
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+}
+
+.back-btn{
+
+    width:42px;
+    height:42px;
+
+    border:none;
+    outline:none;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+
+    color:white;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.back-btn:hover{
+
+    background:white;
+    color:#2E7C82;
+
+}
+
+.back-btn .material-icons-outlined{
+
+    font-size:22px;
+
+}
+
+.report-header h1{
+
+    font-size:26px;
+    font-weight:700;
+
+}
+
+.empty-space{
+
+    width:42px;
+
+}
+
+.header-subtitle{
+
+    margin-top:14px;
+
+    text-align:center;
+
+    font-size:14px;
+
+    opacity:.9;
+
+}
+
+/* ===================================
+   MAIN
+=================================== */
+
+main{
+
+    padding:28px 0 120px;
+
+}
+```
+```css
+/* ===================================
+   UPLOAD CARD
+=================================== */
+
+.upload-card{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:24px;
+
+    margin-bottom:22px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.upload-box{
+
+    width:100%;
+
+    min-height:240px;
+
+    border:2px dashed #4F9EA4;
+
+    border-radius:22px;
+
+    background:#F8FCFC;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.upload-box:hover{
+
+    background:#EEF9F9;
+
+    border-color:#2E7C82;
+
+    transform:translateY(-2px);
+
+}
+
+#uploadContent{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+#uploadContent .material-icons-outlined{
+
+    font-size:60px;
+
+    color:#4F9EA4;
+
+    margin-bottom:14px;
+
+}
+
+#uploadContent h3{
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#1F2937;
+
+    margin-bottom:6px;
+
+}
+
+#uploadContent p{
+
+    font-size:14px;
+
+    color:#6B7280;
+
+}
+
+/* ===================================
+   IMAGE PREVIEW
+=================================== */
+
+#previewImage{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    display:none;
+
+}
+
+#previewImage.show{
+
+    display:block;
+
+}
+
+.hide-upload{
+
+    display:none !important;
+
+}
+/* ``` */
+/* ```css */
+/* ===================================
+   FORM CARD
+=================================== */
+
+.form-card{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:24px;
+
+    margin-bottom:22px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.form-card h2{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#1F2937;
+
+    margin-bottom:0 0 22px;;
+
+}
+
+.form-card{
+    margin-bottom:26px;
+}
+
+/* ===================================
+   INPUT GROUP
+=================================== */
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:20px;
+
+}
+
+.input-group:last-child{
+
+    margin-bottom:0;
+
+}
+
+.input-group label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#374151;
+
+    margin-bottom:8px;
+
+}
+
+/* ===================================
+   INPUTS
+=================================== */
+
+.input-group input,
+
+.input-group textarea,
+
+.input-group select{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border:1.8px solid #D1D5DB;
+
+    border-radius:14px;
+
+    background:#FFFFFF;
+
+    font-size:15px;
+
+    font-family:'Poppins',sans-serif;
+
+    color:#1F2937;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+/* ===================================
+   TEXTAREA
+=================================== */
+
+.input-group textarea{
+
+    resize:vertical;
+
+    min-height:110px;
+
+}
+
+/* ===================================
+   SELECT
+=================================== */
+
+.input-group select{
+
+    cursor:pointer;
+
+}
+
+/* ===================================
+   PLACEHOLDER
+=================================== */
+
+.input-group input::placeholder,
+
+.input-group textarea::placeholder{
+
+    color:#9CA3AF;
+
+}
+
+/* ===================================
+   FOCUS EFFECT
+=================================== */
+
+.input-group input:focus,
+
+.input-group textarea:focus,
+
+.input-group select:focus{
+
+    border-color:#4F9EA4;
+
+    box-shadow:0 0 0 4px rgba(79,158,164,.15);
+
+}
+/* ``` */
+/* ```css */
+/* ===================================
+   CONTACT SECTION
+=================================== */
+
+.submit-section{
+
+    margin-top:8px;
+
+    margin-bottom:30px;
+
+}
+
+/* ===================================
+   SUBMIT BUTTON
+=================================== */
+
+.submit-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(135deg,#4F9EA4,#2E7C82);
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    font-family:'Poppins',sans-serif;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    box-shadow:0 10px 24px rgba(79,158,164,.35);
+
+    transition:.3s ease;
+
+}
+
+/* ===================================
+   ICON
+=================================== */
+
+.submit-btn .material-icons-outlined{
+
+    font-size:22px;
+
+}
+
+/* ===================================
+   HOVER
+=================================== */
+
+.submit-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 14px 28px rgba(46,124,130,.40);
+
+}
+
+/* ===================================
+   ACTIVE
+=================================== */
+
+.submit-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ===================================
+   DISABLED
+=================================== */
+
+.submit-btn:disabled{
+
+    opacity:.65;
+
+    cursor:not-allowed;
+
+    transform:none;
+
+    box-shadow:none;
+
+}
+
+/* ===================================
+   SMOOTH TRANSITIONS
+=================================== */
+
+input,
+textarea,
+select,
+button,
+.upload-box,
+.form-card{
+
+    transition:.3s ease;
+
+}
+/* ``` */
+/* ```css */
+/* ===================================
+   CARD HOVER EFFECT
+=================================== */
+
+.upload-card:hover,
+.form-card:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 12px 26px rgba(0,0,0,.10);
+
+}
+
+/* ===================================
+   IMAGE PREVIEW
+=================================== */
+
+#previewImage{
+
+    animation:fadeIn .35s ease;
+
+}
+
+/* ===================================
+   SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF5F5;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4F9EA4;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#2E7C82;
+
+}
+
+/* ===================================
+   ANIMATION
+=================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.96);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width:768px){
+
+    .container{
+
+        width:94%;
+
+    }
+
+    .report-header{
+
+        padding:20px 0 32px;
+
+    }
+
+    .report-header h1{
+
+        font-size:22px;
+
+    }
+
+    .header-subtitle{
+
+        font-size:13px;
+
+    }
+
+    .upload-card,
+    .form-card{
+
+        padding:20px;
+
+        border-radius:20px;
+
+    }
+
+    .upload-box{
+
+        min-height:210px;
+
+    }
+
+    #previewImage{
+
+        height:210px;
+
+    }
+
+    .submit-btn{
+
+        height:54px;
+
+        font-size:16px;
+
+    }
+
+}
+
+/* ===================================
+   SMALL MOBILE
+=================================== */
+
+@media (max-width:420px){
+
+    .container{
+
+        width:95%;
+
+    }
+
+    .report-header h1{
+
+        font-size:20px;
+
+    }
+
+    .upload-box{
+
+        min-height:190px;
+
+    }
+
+    #previewImage{
+
+        height:190px;
+
+    }
+
+    .form-card h2{
+
+        font-size:18px;
+
+    }
+
+    .input-group input,
+    .input-group textarea,
+    .input-group select{
+
+        font-size:14px;
+
+    }
+
+    .submit-btn{
+
+        height:52px;
+
+        font-size:15px;
+
+    }
+
+}
+/* ``` */

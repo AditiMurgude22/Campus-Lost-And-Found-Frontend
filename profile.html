@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | Campus Lost & Found</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+    <header class="profile-hero">
+        <div class="container">
+            <div class="profile-hero-top">
+                <button class="back-btn" aria-label="Back" onclick="window.location.href='home.html'">
+                    <span class="material-icons-outlined">arrow_back</span>
+                </button>
+
+                <button class="settings-btn" aria-label="Settings">
+                    <span class="material-icons-outlined">settings</span>
+                </button>
+            </div>
+
+            <div class="profile-hero-center">
+                <div class="avatar-wrap">
+                    <img id="profileImage" class="avatar-img" src="" alt="Profile" />
+                    <div id="profileInitials" class="avatar-initials" aria-hidden="true"></div>
+                </div>
+
+                <h2 id="profileFullName" class="profile-name">--</h2>
+                <p id="profileDepartment" class="profile-department">--</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="profile-main">
+        <div class="container">
+            <section class="profile-card" aria-label="Profile Information">
+                <div class="profile-card-inner">
+                    <div class="row">
+                        <span class="row-icon">👤</span>
+                        <div class="row-text">
+                            <div class="row-label">Full Name</div>
+                            <div id="infoFullName" class="row-value">--</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <span class="row-icon">📧</span>
+                        <div class="row-text">
+                            <div class="row-label">Email</div>
+                            <div id="infoEmail" class="row-value">--</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <span class="row-icon">📱</span>
+                        <div class="row-text">
+                            <div class="row-label">Phone Number</div>
+                            <div id="infoPhone" class="row-value">--</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <span class="row-icon">🏫</span>
+                        <div class="row-text">
+                            <div class="row-label">Department</div>
+                            <div id="infoDepartment" class="row-value">--</div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <span class="row-icon">🎓</span>
+                        <div class="row-text">
+                            <div class="row-label">Year</div>
+                            <div id="infoYear" class="row-value">--</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="report-summary" aria-label="Report Summary">
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-left">
+                            <span class="material-icons-outlined summary-icon lost">warning</span>
+
+                            <div>
+                                <div class="summary-title">Lost Reports</div>
+                                <div id="lostCount" class="summary-value">12</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-card">
+                        <div class="summary-left">
+                            <span class="material-icons-outlined summary-icon found">inventory_2</span>
+
+                            <div>
+                                <div class="summary-title">Found Reports</div>
+                                <div id="foundCount" class="summary-value">7</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="summary-placeholder" aria-hidden="true"></div>
+            </section>
+
+            <section class="profile-actions" aria-label="Profile Actions">
+                <button id="editProfileBtn" class="action-btn" type="button">Edit Profile</button>
+                <button id="logoutBtn" class="action-btn action-logout" type="button">
+                    Logout
+                </button>
+                <button class="action-btn action-help" type="button" onclick="window.location.href='help.html'">Help & Support</button>
+            </section>
+
+        </div>
+
+        <!-- Bottom navigation -->
+        <nav class="bottom-nav">
+            <a href="home.html">
+                <span class="material-icons-outlined">
+
+                    home
+
+                </span>
+
+                <p>Home</p>
+
+            </a>
+
+            <a href="messages.html">
+
+                <span class="material-icons-outlined">
+
+                    chat
+
+                </span>
+
+                <p>Messages</p>
+
+            </a>
+
+            <a href="report.html">
+
+                <span class="material-icons-outlined">
+
+                    report
+
+                </span>
+
+                <p>Report</p>
+
+            </a>
+
+            <a href="profile.html" class="active">
+
+                <span class="material-icons-outlined">
+
+                    person
+
+                </span>
+
+                <p>Profile</p>
+
+            </a>
+
+        </nav>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/profile.js"></script>
+</body>
+
+</html>
+

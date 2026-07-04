@@ -1,0 +1,177 @@
+/* ===========================
+   HELP & SUPPORT PAGE
+=========================== */
+
+.help-hero{
+    width:100%;
+    background:linear-gradient(135deg,#58A8AD,#3F8B90);
+    border-bottom-left-radius:42px;
+    border-bottom-right-radius:42px;
+    padding:26px 0 58px;
+    position:relative;
+}
+
+.help-hero-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+}
+
+/* Reuse existing button visuals (same class name as other pages) */
+.back-btn{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+    background:rgba(255,255,255,.18);
+    border:2px solid rgba(255,255,255,.35);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:.25s;
+    cursor:pointer;
+}
+
+.back-btn:hover{
+    background:#ffffff;
+}
+
+.back-btn .material-icons-outlined{
+    font-size:28px;
+    color:#ffffff;
+}
+
+.back-btn:hover .material-icons-outlined{
+    color:#3F8B90;
+}
+
+.help-title-wrap{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.help-title{
+    color:#fff;
+    font-size:28px;
+    font-weight:800;
+    line-height:1.2;
+}
+
+.help-spacer{
+    width:52px;
+    height:52px;
+}
+
+.help-main{
+    padding-top:30px;
+    padding-bottom:140px; /* space for bottom nav */
+}
+
+.help-card{
+    background:#ffffff;
+    border-radius:28px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    padding:20px;
+    margin-bottom:18px;
+}
+
+.help-card-inner{
+    padding:6px;
+}
+
+.help-card-heading{
+    font-size:20px;
+    font-weight:900;
+    color:#184A61;
+    margin-bottom:10px;
+}
+
+.help-card-text{
+    font-size:14.5px;
+    color:#5E6D76;
+    font-weight:500;
+    line-height:1.7;
+}
+
+.help-list{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.help-list li{
+    font-size:14.5px;
+    color:#5E6D76;
+    font-weight:600;
+    line-height:1.9;
+    padding-left:14px;
+    position:relative;
+}
+
+.help-list li::before{
+    content:"";
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:rgba(79,158,164,.20);
+    position:absolute;
+    left:0;
+    top:0.7em;
+}
+
+.help-steps{
+    list-style:none;
+    padding:0;
+    margin:0;
+    counter-reset:step;
+}
+
+.help-steps li{
+    font-size:14.5px;
+    color:#5E6D76;
+    font-weight:600;
+    line-height:1.9;
+    padding:12px 14px;
+    background:#F7FBFB;
+    border-radius:22px;
+    margin-bottom:10px;
+    position:relative;
+}
+
+.help-steps li strong{
+    color:#184A61;
+}
+
+.faq{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.faq-item{
+    background:#F7FBFB;
+    border-radius:22px;
+    padding:14px 14px;
+    border:1px solid rgba(79,158,164,.10);
+}
+
+.faq-q{
+    font-size:15px;
+    font-weight:900;
+    color:#184A61;
+    margin-bottom:6px;
+}
+
+.faq-a{
+    font-size:14.5px;
+    color:#5E6D76;
+    font-weight:600;
+    line-height:1.7;
+}
+
+.help-thanks{
+    background:linear-gradient(135deg, rgba(79,163,168,.10), rgba(46,124,130,.06));
+    border:1px solid rgba(79,158,164,.18);
+}
+

@@ -1,0 +1,1385 @@
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero{
+    width:100%;
+    background:linear-gradient(135deg,#58A8AD,#3F8B90);
+    border-bottom-left-radius:42px;
+    border-bottom-right-radius:42px;
+    padding:35px 0 90px;
+    position:relative;
+}
+
+.hero-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.hero-top h1{
+    color:#fff;
+    font-size:28px !important;
+    font-weight:700;
+    line-height:1;
+    margin-bottom:8px;
+}
+
+.hero-top p{
+    color:rgba(255,255,255,.9);
+    font-size:16px;
+    font-weight:400;
+}
+
+.profile-btn{
+
+    width:58px;
+    height:58px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+
+    border:2px solid rgba(255,255,255,.35);
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    transition:.25s;
+
+    cursor:pointer;
+}
+
+.profile-btn:hover{
+
+    background:#ffffff;
+
+}
+
+.profile-btn:hover .material-icons-outlined{
+
+    color:#3F8B90;
+
+}
+
+.profile-btn .material-icons-outlined{
+
+    font-size:32px;
+    color:white;
+
+}
+
+/* ===========================
+   SEARCH BAR
+=========================== */
+
+.search-box{
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:-35px;
+
+    transform:translateX(-50%);
+
+    width:92%;
+    max-width:1180px;
+
+    height:72px;
+
+    background:#fff;
+
+    border-radius:36px;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+
+    display:flex;
+
+    align-items:center;
+
+    padding:0 25px;
+
+    z-index:100;
+
+}
+
+.search-box .material-icons-outlined{
+
+    font-size:28px;
+
+    color:#8A9BA5;
+
+    margin-right:15px;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    font-size:16px;
+
+    color:#184A61;
+
+}
+
+.search-box input::placeholder{
+
+    color:#9BA8AF;
+
+}
+
+/* ===========================
+   MAIN AREA
+=========================== */
+
+main{
+
+    padding-top:70px;
+
+}
+
+.container{
+
+    width:92%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+/* ===================================================
+   REPORT ITEM CARD
+=================================================== */
+
+.report-section{
+    position:relative;
+    margin-top:-10px;
+    margin-bottom:30px;
+}
+
+.report-card{
+
+    width:100%;
+    min-height:105px;
+
+    background:linear-gradient(135deg,#4FA3A8,#3E8B90);
+
+    border-radius:28px;
+
+    box-shadow:0 18px 40px rgba(0,0,0,.10);
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:22px 28px;
+
+    cursor:pointer;
+
+    transition:.3s ease;
+
+}
+
+.report-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 25px 50px rgba(0,0,0,.15);
+
+}
+
+.report-left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.plus-circle{
+
+    width:56px;
+
+    height:56px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.18);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-shrink:0;
+
+}
+
+.plus-circle .material-icons-outlined{
+
+    font-size:34px;
+
+    color:#ffffff;
+
+    font-weight:700;
+
+}
+
+.report-left h2{
+
+    color:#ffffff;
+
+    font-size:20px;
+
+    font-weight:700;
+
+    margin-bottom:3px;
+
+}
+
+.report-left p{
+
+    color:rgba(255,255,255,.88);
+
+    font-size:14px;
+
+    font-weight:400;
+
+}
+
+.white-dot{
+
+    width:16px;
+
+    height:16px;
+
+    background:#ffffff;
+
+    border-radius:50%;
+
+    box-shadow:0 0 10px rgba(255,255,255,.6);
+
+}
+
+/* ===================================================
+   LOST / FOUND SECTION
+=================================================== */
+
+.stats{
+
+    margin-top:25px;
+
+    margin-bottom:35px;
+
+}
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+/* ===================================================
+   LOST & FOUND CARDS
+=================================================== */
+
+/* Active (selected) state (single-select per group)
+   Visual requirement: keep card background WHITE and highlight ONLY the border.
+*/
+.category-item.active,
+.stat-card.active{
+    background:#ffffff !important;
+    border:2px solid #4F9EA4;
+    box-shadow:0 0 0 3px rgba(79,158,164,.08);
+    transition:0.25s ease;
+}
+
+/* Keep existing text/icon colors (do not force white) */
+.category-item.active *{
+    transition:0.25s ease;
+}
+
+.stat-card.active{
+    /* keep original h3/p/icon colors */
+    color:inherit;
+}
+
+.stat-card.active .material-icons-outlined{
+    color:inherit;
+}
+
+.category-item.active .category-circle{
+    /* keep original circle background */
+    background:inherit;
+}
+
+.stat-card{
+    background:#ffffff;
+    border-radius:28px;
+
+    padding:28px 24px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    justify-content:center;
+
+    box-shadow:0 12px 28px rgba(0,0,0,.08);
+
+    transition:.3s ease;
+
+    cursor:pointer;
+
+    min-height:170px;
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 22px 45px rgba(0,0,0,.12);
+
+}
+
+.stat-icon{
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.lost{
+
+    background:#FFE9E8;
+
+}
+
+.found{
+
+    background:#E8F8EF;
+
+}
+
+.lost .material-icons-outlined{
+
+    color:#F05555;
+
+    font-size:34px;
+
+}
+
+.found .material-icons-outlined{
+
+    color:#22A06B;
+
+    font-size:34px;
+
+}
+
+.stat-card h3{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#184A61;
+
+    margin-bottom:6px;
+
+}
+
+.stat-card p{
+
+    font-size:14px;
+
+    color:#82919A;
+
+    font-weight:500;
+
+}
+
+
+/* ===================================================
+   CATEGORIES
+=================================================== */
+
+.categories{
+
+    margin-top:15px;
+
+    margin-bottom:40px;
+
+}
+
+.section-head{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:22px;
+
+}
+
+.section-head h2{
+
+    font-size:24px;
+
+    color:#184A61;
+
+    font-weight:700;
+
+}
+
+.section-head a{
+
+    color:#4F9EA4;
+
+    font-weight:600;
+
+    font-size:15px;
+
+}
+
+.category-grid{
+    display:grid;
+    /* Desktop: 5 cards per row. Keep equal width & spacing. */
+    grid-template-columns:repeat(5,1fr);
+    gap:22px;
+}
+
+
+.category-item{
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:24px 18px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    box-shadow:0 10px 24px rgba(0,0,0,.08);
+
+    transition:.25s ease;
+
+    cursor:pointer;
+
+}
+
+.category-item:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.category-circle{
+
+    width:68px;
+
+    height:68px;
+
+    border-radius:50%;
+
+    background:#EEF8F8;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:32px;
+
+    margin-bottom:14px;
+
+}
+
+.category-item span{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#184A61;
+
+    text-align:center;
+
+}
+
+/* ===================================================
+   RECENT REPORTS
+=================================================== */
+
+.recent{
+
+    margin-top:10px;
+
+    margin-bottom:120px;
+
+}
+
+#recentReports{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:16px;
+
+}
+
+
+
+/* ===================================================
+   REPORT CARD
+=================================================== */
+
+.report-item{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(2, 6, 23, .08);
+
+    transition:transform .2s ease, box-shadow .2s ease;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:stretch;
+
+    gap:14px;
+
+    padding:14px;
+
+}
+
+
+.report-item:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 24px 45px rgba(0,0,0,.13);
+
+}
+
+.report-image{
+
+    width:70px;
+
+    height:70px;
+
+    object-fit:cover;
+
+    display:block;
+
+    border-radius:16px;
+
+    flex-shrink:0;
+
+}
+
+
+
+.report-body{
+
+    padding:22px;
+
+}
+
+.report-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:12px;
+
+}
+
+.report-title{
+
+    font-size:20px;
+
+    font-weight:700;
+
+    color:#184A61;
+
+}
+
+.status{
+
+    padding:6px 16px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.status-open{
+
+    background:#dcfce7;
+
+    color:#22c55e;
+
+}
+
+
+.status-claimed{
+
+    background:#FFF4E5;
+
+    color:#D48806;
+
+}
+
+.status-lost{
+
+    background:#ffe4e6;
+
+    color:#e11d48;
+
+}
+
+.status-found{
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+}
+
+
+.status-closed{
+
+    background:#FDECEC;
+
+    color:#E5484D;
+
+}
+
+/* Keep status badges aligned with requested lost/found palette */
+.status-open,
+.status-claimed,
+.status-lost,
+.status-found{
+
+    border-radius:999px;
+
+    line-height:1;
+
+}
+
+
+.report-description{
+
+    font-size:14px;
+
+    color:#7B8C95;
+
+    line-height:1.6;
+
+    margin-bottom:18px;
+
+}
+
+.report-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+}
+
+.info-row{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:#63727A;
+
+    font-size:14px;
+
+}
+
+.info-row .material-icons-outlined{
+
+    font-size:20px;
+
+    color:#4F9EA4;
+
+}
+
+.report-footer {
+    margin-top:18px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* ===================================================
+   REPORT ACTION BUTTONS (Chat/Delete)
+   - CSS-only polish for .report-chat / .report-delete
+   - Keep card layout unchanged
+=================================================== */
+.report-actions,
+.report-footer .report-actions{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:10px; /* requirement: 8–12px */
+}
+
+/* Modern pill base */
+.report-actions .report-chat,
+.report-actions .report-delete,
+.report-chat,
+.report-delete{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+
+    padding:10px 14px;
+    border-radius:22px; /* 20–25px */
+
+    font-size:13px;
+    font-weight:700;
+    line-height:1;
+
+    border:1px solid transparent;
+    text-decoration:none;
+    white-space:nowrap;
+
+    box-shadow:0 6px 14px rgba(0,0,0,.08);
+    transition:transform .2s ease, box-shadow .25s ease, filter .25s ease, background .2s ease, border-color .2s ease;
+}
+
+/* Ensure icons look intentional (emoji already in markup) */
+.report-actions .report-chat,
+.report-actions .report-delete{
+    user-select:none;
+}
+
+/* Chat: soft blue/teal */
+.report-actions .report-chat,
+.report-chat{
+    color:#0B5C63;
+    background:linear-gradient(135deg, rgba(79,163,168,.18), rgba(46,124,130,.10));
+    border-color:rgba(79,158,164,.30);
+}
+
+.report-actions .report-chat .material-icons-outlined,
+.report-chat .material-icons-outlined{
+    font-size:18px;
+}
+
+.report-actions .report-chat:hover,
+.report-chat:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 26px rgba(46,124,130,.25);
+    filter:saturate(1.05);
+}
+
+.report-actions .report-chat:active,
+.report-chat:active{
+    transform:translateY(-1px) scale(.99);
+}
+
+/* Delete: soft red / danger */
+.report-actions .report-delete,
+.report-delete{
+    color:#8F1D1D;
+    background:linear-gradient(135deg, rgba(225,29,72,.16), rgba(229,72,77,.10));
+    border-color:rgba(225,29,72,.28);
+}
+
+.report-actions .report-delete:hover,
+.report-delete:hover{
+    transform:translateY(-2px);
+    box-shadow:0 14px 26px rgba(225,29,72,.22);
+    background:linear-gradient(135deg, rgba(225,29,72,.22), rgba(229,72,77,.14));
+    border-color:rgba(225,29,72,.40);
+}
+
+.report-actions .report-delete:active,
+.report-delete:active{
+    transform:translateY(-1px) scale(.99);
+}
+
+/* Responsive: prevent layout shift; keep buttons on one line */
+@media (max-width:480px){
+    .report-actions,
+    .report-footer .report-actions{
+        gap:8px;
+    }
+    .report-actions .report-chat,
+    .report-actions .report-delete,
+    .report-chat,
+    .report-delete{
+        padding:9px 12px;
+        border-radius:20px;
+        font-size:12px;
+    }
+}
+
+
+.type{
+
+    padding:7px 18px;
+
+    border-radius:25px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.type-lost{
+
+    background:#FFEAEA;
+
+    color:#E5484D;
+
+}
+
+.type-found{
+
+    background:#E9F8EF;
+
+    color:#22A06B;
+
+}
+
+.owner{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.owner-avatar{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:#4F9EA4;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:16px;
+
+    font-weight:700;
+
+}
+
+.owner-name{
+
+    font-size:14px;
+
+    color:#184A61;
+
+    font-weight:600;
+
+}
+
+
+/* ===================================================
+   EMPTY STATE
+=================================================== */
+
+.empty-state{
+
+    width:100%;
+
+    grid-column:1/-1;
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:60px 40px;
+
+    text-align:center;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.07);
+
+}
+
+.empty-state .material-icons-outlined{
+
+    font-size:70px;
+
+    color:#4F9EA4;
+
+    margin-bottom:18px;
+
+}
+
+.empty-state h3{
+
+    color:#184A61;
+
+    font-size:26px;
+
+    margin-bottom:10px;
+
+}
+
+.empty-state p{
+
+    color:#7A8A93;
+
+    font-size:16px;
+
+}
+
+/* ===================================================
+   BOTTOM NAVIGATION
+=================================================== */
+
+.bottom-nav{
+
+    position:fixed;
+
+    bottom:20px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:92%;
+
+    max-width:900px;
+
+    height:78px;
+
+    background:#ffffff;
+
+    border-radius:28px;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+
+    display:flex;
+
+    justify-content:space-around;
+
+    align-items:center;
+
+    z-index:999;
+
+}
+
+.bottom-nav a{
+
+    flex:1;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:6px;
+
+    color:#8A99A2;
+
+    text-decoration:none;
+
+    transition:.25s;
+
+}
+
+.bottom-nav a .material-icons-outlined{
+
+    font-size:28px;
+
+}
+
+.bottom-nav a p{
+
+    font-size:13px;
+
+    font-weight:500;
+
+}
+
+.bottom-nav a:hover{
+
+    color:#4F9EA4;
+
+}
+
+.bottom-nav a.active{
+
+    color:#4F9EA4;
+
+}
+
+.bottom-nav a.active .material-icons-outlined{
+
+    transform:scale(1.1);
+
+}
+
+
+/* ===================================================
+   SCROLLBAR
+=================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#4F9EA4;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#EEF7F7;
+
+}
+
+
+/* ===================================================
+   SMOOTH ANIMATION
+=================================================== */
+
+.stat-card,
+.category-item,
+.report-card,
+.report-item,
+.profile-btn,
+.search-box{
+
+    transition:all .3s ease;
+
+}
+
+
+/* ===================================================
+   TABLET
+=================================================== */
+
+@media(max-width:992px){
+
+.hero-top h1{
+
+    font-size:34px;
+
+}
+
+
+.search-box{
+
+    width:94%;
+
+}
+
+
+.stats-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.category-grid{
+
+    /* Tablet: 2–3 per row (use 3 for better packing; wraps automatically) */
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+#recentReports{
+
+    grid-template-columns:1fr;
+
+}
+
+.bottom-nav{
+
+    width:95%;
+
+}
+
+}
+
+
+
+/* ===================================================
+   MOBILE
+=================================================== */
+
+@media(max-width:768px){
+
+.hero{
+
+    padding:28px 0 85px;
+
+}
+
+
+.hero-top{
+    flex-direction:column;
+
+
+    gap:18px;
+
+}
+
+.profile-btn{
+
+    align-self:flex-end;
+
+}
+
+.hero-top h1{
+
+    font-size:30px;
+
+}
+
+.hero-top p{
+
+    font-size:16px;
+
+}
+
+.search-box{
+
+    width:92%;
+
+    height:64px;
+
+    bottom:-30px;
+
+}
+
+.search-box input{
+
+    font-size:16px;
+
+}
+
+.report-card{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+}
+
+.white-dot{
+
+    display:none;
+
+}
+
+.category-grid{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.section-head{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:8px;
+
+}
+
+.bottom-nav{
+
+    height:72px;
+
+}
+
+.bottom-nav a p{
+
+    font-size:12px;
+
+}
+
+}
+
+
+/* ===================================================
+   SMALL MOBILE
+=================================================== */
+
+@media(max-width:480px){
+
+.container{
+
+    width:94%;
+
+}
+
+#recentReports{
+
+    gap:14px;
+
+}
+
+
+.hero-top h1{
+
+    font-size:26px;
+
+}
+
+.search-box{
+
+    height:58px;
+
+    padding:0 18px;
+
+}
+
+.search-box .material-icons-outlined{
+
+    font-size:24px;
+
+}
+
+.report-left h2{
+
+    font-size:20px;
+
+}
+
+.report-left p{
+
+    font-size:14px;
+
+}
+
+.stat-card{
+
+    min-height:150px;
+
+}
+
+.stat-card h3{
+
+    font-size:20px;
+
+}
+
+.category-circle{
+
+    width:58px;
+
+    height:58px;
+
+    font-size:28px;
+
+}
+
+.category-item span{
+
+    font-size:14px;
+
+}
+
+.report-image{
+
+    height:180px;
+
+}
+
+.bottom-nav{
+
+    bottom:12px;
+
+    border-radius:22px;
+
+}
+
+}
+
+
+/* ===================================================
+   END OF FILE
+=================================================== */
